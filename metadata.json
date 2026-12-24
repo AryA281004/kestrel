@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel — Universal File Converter",
+  "description": "Every file. Every format. One workspace. Convert, compress, edit, merge, split, extract, and optimize documents, PDFs, images, spreadsheets, presentations, audio, video, archives, developer data, and 3D meshes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
